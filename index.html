@@ -1,408 +1,513 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./svg/disk.svg" />
     <title>Закрывающий тег</title>
     <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/style.css" />
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
+    <svg width="0" height="0" aria-hidden="true" class="visually-hidden">
+      <symbol id="disk" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M1 1h16l6 6v16H1zm2 2v18h2V13h14v8h2V8l-5-5v7H5V3zm4 0v5h7V3zm0 12v6h10v-6z"
+        />
+      </symbol>
+    </svg>
     <header class="header block">
-      <h1 class="header__logo">&lt;/&gt;</h1>
-      <p class="header__subtitle">Закрывающий тег</p>
+      <span class="header__logo">&lt;/HTML&gt;</span>
+      <h1>Закрывающий тег</h1>
     </header>
-
     <main class="content block">
       <article class="card">
+        <h2 class="card__title">
+          Фритрек и нулевой спринт: Подготовка к работе
+        </h2>
         <div class="card__media">
           <img
-            class="card__image card__image_filter_sepia"
-            src="https://picsum.photos/seed/closing-tag-1/700/700"
-            alt="Абстрактная фотография: первый шаг"
-            width="700"
-            height="700"
+            class="card__image filter-0"
+            width="768"
+            height="768"
+            src="./images/journey.png"
+            alt="Пиксельный автодом на фоне гор и заката"
             loading="lazy"
           />
-          <span class="card__label">Начало</span>
+          <span class="card__label">&lt;/HTML&gt;</span>
         </div>
         <div class="card__body">
-          <h2 class="card__title">Первый шаг</h2>
-          <div class="card__text">
-            <p>
-              Когда я только открыл курс, HTML и CSS казались наборами странных
-              слов. Но первый сверстанный блок сработал, и страх отступил.
-            </p>
-          </div>
+          <p>
+            Когда я только открыл курс, HTML и CSS казались наборами странных
+            слов. Но первый сверстанный блок сработал, и страх отступил.
+          </p>
+          <p>Первую работающую страницу я всё ещё помню.</p>
           <div class="card__actions">
-            <button class="card__like-button command-button" type="button">
-              <svg
-                class="like-icon"
-                viewBox="0 0 40 40"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-              >
+            <button
+              type="button"
+              class="card__icon-button"
+              aria-label="Нравится"
+              aria-pressed="false"
+            >
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
                 <g class="heart">
                   <path
-                    class="core"
-                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                    class="contour"
+                    d="M6 6h9v3h3v3h3V9h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"
                   />
                   <path
                     class="main-body"
-                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    d="M6 9h9v3h3v3h3v-3h3V9h9v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z"
                   />
                   <path
-                    class="contour"
-                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
+                    class="core"
+                    d="M12 15h15v3h-3v3h-3v3h-3v-3h-3v-3h-3z"
                   />
                 </g>
-                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
-                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
-                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+                <path
+                  class="sparks"
+                  d="M0 3h3v3H0zm18-3h3v3h-3zm18 3h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3zM9 33h3v3H9zm18 0h3v3h-3z"
+                />
               </svg>
-              <span class="button__text">Like</span>
             </button>
             <button
-              class="card__icon-button command-button"
               type="button"
-              aria-label="Поставить лайк"
+              class="card__like-button command-button"
+              aria-pressed="false"
             >
-              ♥
+              <span class="button__text">Like</span>
             </button>
           </div>
         </div>
       </article>
-
       <article class="card">
+        <h2 class="card__title">1 спринт: Я — чистый лист</h2>
         <div class="card__media">
           <img
-            class="card__image card__image_filter_cool"
-            src="https://picsum.photos/seed/closing-tag-2/700/700"
-            alt="Абстрактная фотография: первые стили"
-            width="700"
-            height="700"
+            class="card__image filter-1"
+            width="768"
+            height="768"
+            src="./images/journey.png"
+            alt="Пиксельный автодом на фоне гор и заката"
             loading="lazy"
           />
-          <span class="card__label">Удивление</span>
+          <span class="card__label">&lt;/HTML&gt;</span>
         </div>
         <div class="card__body">
-          <h2 class="card__title">Магия CSS</h2>
-          <div class="card__text">
-            <p>
-              Flexbox и Grid открыли глаза на то, как можно управлять страницей.
-              Вместо десятков хаков — пара строк, и всё стоит на месте.
-            </p>
-            <p>
-              Самым полезным оказалось не заучивание свойств, а умение смотреть
-              в инструменты разработчика и спрашивать «почему».
-            </p>
-          </div>
+          <p>
+            Передо мной был пустой index.html и большой макет аукциона. Я
+            разделил страницу на шапку, обложку, лоты и подвал. Сразу стало
+            понятно, с чего начать.
+          </p>
+          <p>Сначала структура, потом отступы.</p>
           <div class="card__actions">
-            <button class="card__like-button command-button" type="button">
-              <svg
-                class="like-icon"
-                viewBox="0 0 40 40"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-              >
+            <button
+              type="button"
+              class="card__icon-button"
+              aria-label="Нравится"
+              aria-pressed="false"
+            >
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
                 <g class="heart">
                   <path
-                    class="core"
-                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                    class="contour"
+                    d="M6 6h9v3h3v3h3V9h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"
                   />
                   <path
                     class="main-body"
-                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    d="M6 9h9v3h3v3h3v-3h3V9h9v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z"
                   />
                   <path
-                    class="contour"
-                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
+                    class="core"
+                    d="M12 15h15v3h-3v3h-3v3h-3v-3h-3v-3h-3z"
                   />
                 </g>
-                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
-                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
-                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+                <path
+                  class="sparks"
+                  d="M0 3h3v3H0zm18-3h3v3h-3zm18 3h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3zM9 33h3v3H9zm18 0h3v3h-3z"
+                />
               </svg>
-              <span class="button__text">Like</span>
             </button>
             <button
-              class="card__icon-button command-button"
               type="button"
-              aria-label="Поставить лайк"
+              class="card__like-button command-button"
+              aria-pressed="false"
             >
-              ♥
+              <span class="button__text">Like</span>
             </button>
           </div>
         </div>
       </article>
-
       <article class="card">
+        <h2 class="card__title">1 спринт: А если не получится?</h2>
         <div class="card__media">
           <img
-            class="card__image card__image_filter_bright"
-            src="https://picsum.photos/seed/closing-tag-3/700/700"
-            alt="Абстрактная фотография: адаптивность"
-            width="700"
-            height="700"
+            class="card__image filter-2"
+            width="768"
+            height="768"
+            src="./images/journey.png"
+            alt="Пиксельный автодом на фоне гор и заката"
             loading="lazy"
           />
-          <span class="card__label">Адаптив</span>
+          <span class="card__label">&lt;CSS&gt;</span>
         </div>
         <div class="card__body">
-          <h2 class="card__title">Работа на любом экране</h2>
-          <div class="card__text">
-            <p>
-              Адаптивная вёрстка — это уважение к человеку по ту сторону
-              экрана. Сначала руками, потом медиазапросами, потом снова руками.
-            </p>
-          </div>
+          <p>
+            Flexbox и Grid открыли глаза на то, как можно управлять страницей.
+            Вместо десятков хаков — пара строк, и всё стоит на месте.
+          </p>
+          <p>Теперь я чаще открываю инспектор браузера.</p>
           <div class="card__actions">
-            <button class="card__like-button command-button" type="button">
-              <svg
-                class="like-icon"
-                viewBox="0 0 40 40"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-              >
+            <button
+              type="button"
+              class="card__icon-button"
+              aria-label="Нравится"
+              aria-pressed="false"
+            >
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
                 <g class="heart">
                   <path
-                    class="core"
-                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                    class="contour"
+                    d="M6 6h9v3h3v3h3V9h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"
                   />
                   <path
                     class="main-body"
-                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    d="M6 9h9v3h3v3h3v-3h3V9h9v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z"
                   />
                   <path
-                    class="contour"
-                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
+                    class="core"
+                    d="M12 15h15v3h-3v3h-3v3h-3v-3h-3v-3h-3z"
                   />
                 </g>
-                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
-                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
-                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+                <path
+                  class="sparks"
+                  d="M0 3h3v3H0zm18-3h3v3h-3zm18 3h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3zM9 33h3v3H9zm18 0h3v3h-3z"
+                />
               </svg>
-              <span class="button__text">Like</span>
             </button>
             <button
-              class="card__icon-button command-button"
               type="button"
-              aria-label="Поставить лайк"
+              class="card__like-button command-button"
+              aria-pressed="false"
             >
-              ♥
+              <span class="button__text">Like</span>
             </button>
           </div>
         </div>
       </article>
-
       <article class="card">
+        <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
         <div class="card__media">
           <img
-            class="card__image card__image_filter_noir"
-            src="https://picsum.photos/seed/closing-tag-4/700/700"
-            alt="Абстрактная фотография: анимации"
-            width="700"
-            height="700"
+            class="card__image filter-3"
+            width="768"
+            height="768"
+            src="./images/journey.png"
+            alt="Пиксельный автодом на фоне гор и заката"
             loading="lazy"
           />
-          <span class="card__label">Движение</span>
+          <span class="card__label">&lt;designtips&gt;</span>
         </div>
         <div class="card__body">
-          <h2 class="card__title">Оживил страницу</h2>
-          <div class="card__text">
-            <p>
-              Переходы и keyframes сначала пугали. Потом я понял: анимация —
-              это просто время, функция и повторение.
-            </p>
-          </div>
+          <p>
+            В «Посмотри в окно» я долго выравнивал форму поиска. Стоило сменить
+            город, и длинное название сдвигало соседние элементы. Пришлось
+            разобраться, как сетка распределяет свободное место.
+          </p>
+          <p>С тех пор проверяю вёрстку на длинных строках.</p>
           <div class="card__actions">
-            <button class="card__like-button command-button" type="button">
-              <svg
-                class="like-icon"
-                viewBox="0 0 40 40"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-              >
+            <button
+              type="button"
+              class="card__icon-button"
+              aria-label="Нравится"
+              aria-pressed="false"
+            >
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
                 <g class="heart">
                   <path
-                    class="core"
-                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                    class="contour"
+                    d="M6 6h9v3h3v3h3V9h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"
                   />
                   <path
                     class="main-body"
-                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    d="M6 9h9v3h3v3h3v-3h3V9h9v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z"
                   />
                   <path
-                    class="contour"
-                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
+                    class="core"
+                    d="M12 15h15v3h-3v3h-3v3h-3v-3h-3v-3h-3z"
                   />
                 </g>
-                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
-                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
-                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+                <path
+                  class="sparks"
+                  d="M0 3h3v3H0zm18-3h3v3h-3zm18 3h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3zM9 33h3v3H9zm18 0h3v3h-3z"
+                />
               </svg>
-              <span class="button__text">Like</span>
             </button>
             <button
-              class="card__icon-button command-button"
               type="button"
-              aria-label="Поставить лайк"
+              class="card__like-button command-button"
+              aria-pressed="false"
             >
-              ♥
+              <span class="button__text">Like</span>
             </button>
           </div>
         </div>
       </article>
-
       <article class="card">
+        <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
         <div class="card__media">
           <img
-            class="card__image card__image_filter_warm"
-            src="https://picsum.photos/seed/closing-tag-5/700/700"
-            alt="Абстрактная фотография: JavaScript"
-            width="700"
-            height="700"
+            class="card__image filter-4"
+            width="768"
+            height="768"
+            src="./images/journey.png"
+            alt="Пиксельный автодом на фоне гор и заката"
             loading="lazy"
           />
-          <span class="card__label">Код</span>
+          <span class="card__label">care</span>
         </div>
         <div class="card__body">
-          <h2 class="card__title">JavaScript</h2>
-          <div class="card__text">
-            <p>
-              Первые функции, события и DOM-запросы. Я начал понимать, что
-              страница — это дерево, с которым можно разговаривать.
-            </p>
-          </div>
+          <p>
+            Больше всего помог простой совет — пройти страницу с клавиатуры. Так
+            я заметил, что при переходе к фильтрам теряю из виду фокус.
+          </p>
+          <p>Хочу сохранить привычку просить обратную связь.</p>
           <div class="card__actions">
-            <button class="card__like-button command-button" type="button">
-              <svg
-                class="like-icon"
-                viewBox="0 0 40 40"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-              >
+            <button
+              type="button"
+              class="card__icon-button"
+              aria-label="Нравится"
+              aria-pressed="false"
+            >
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
                 <g class="heart">
                   <path
-                    class="core"
-                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                    class="contour"
+                    d="M6 6h9v3h3v3h3V9h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"
                   />
                   <path
                     class="main-body"
-                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    d="M6 9h9v3h3v3h3v-3h3V9h9v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z"
                   />
                   <path
-                    class="contour"
-                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
+                    class="core"
+                    d="M12 15h15v3h-3v3h-3v3h-3v-3h-3v-3h-3z"
                   />
                 </g>
-                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
-                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
-                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+                <path
+                  class="sparks"
+                  d="M0 3h3v3H0zm18-3h3v3h-3zm18 3h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3zM9 33h3v3H9zm18 0h3v3h-3z"
+                />
               </svg>
-              <span class="button__text">Like</span>
             </button>
             <button
-              class="card__icon-button command-button"
               type="button"
-              aria-label="Поставить лайк"
+              class="card__like-button command-button"
+              aria-pressed="false"
             >
-              ♥
+              <span class="button__text">Like</span>
             </button>
           </div>
         </div>
       </article>
-
       <article class="card">
+        <h2 class="card__title">3 спринт: Обходные стратегии</h2>
         <div class="card__media">
           <img
-            class="card__image card__image_filter_faded"
-            src="https://picsum.photos/seed/closing-tag-6/700/700"
-            alt="Абстрактная фотография: проекты"
-            width="700"
-            height="700"
+            class="card__image filter-5"
+            width="768"
+            height="768"
+            src="./images/journey.png"
+            alt="Пиксельный автодом на фоне гор и заката"
             loading="lazy"
           />
-          <span class="card__label">Проекты</span>
+          <span class="card__label">&lt;support&gt;</span>
         </div>
         <div class="card__body">
-          <h2 class="card__title">От идеи до сдачи</h2>
-          <div class="card__text">
-            <p>
-              Сначала казалось, что проекты не по силам. Но один шаг за другим
-              — и вот уже готовый сайт, который открывается в браузере.
-            </p>
-          </div>
+          <p>
+            Адаптивная вёрстка — это уважение к человеку по ту сторону экрана.
+            Сначала руками, потом медиазапросами, потом снова руками.
+          </p>
+          <p>Теперь меняю ширину окна ещё во время работы.</p>
           <div class="card__actions">
-            <button class="card__like-button command-button" type="button">
-              <svg
-                class="like-icon"
-                viewBox="0 0 40 40"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-              >
+            <button
+              type="button"
+              class="card__icon-button"
+              aria-label="Нравится"
+              aria-pressed="false"
+            >
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
                 <g class="heart">
                   <path
-                    class="core"
-                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                    class="contour"
+                    d="M6 6h9v3h3v3h3V9h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"
                   />
                   <path
                     class="main-body"
-                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    d="M6 9h9v3h3v3h3v-3h3V9h9v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z"
                   />
                   <path
-                    class="contour"
-                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
+                    class="core"
+                    d="M12 15h15v3h-3v3h-3v3h-3v-3h-3v-3h-3z"
                   />
                 </g>
-                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
-                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
-                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+                <path
+                  class="sparks"
+                  d="M0 3h3v3H0zm18-3h3v3h-3zm18 3h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3zM9 33h3v3H9zm18 0h3v3h-3z"
+                />
               </svg>
-              <span class="button__text">Like</span>
             </button>
             <button
-              class="card__icon-button command-button"
               type="button"
-              aria-label="Поставить лайк"
+              class="card__like-button command-button"
+              aria-pressed="false"
             >
-              ♥
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+        <div class="card__media">
+          <img
+            class="card__image filter-6"
+            width="768"
+            height="768"
+            src="./images/journey.png"
+            alt="Пиксельный автодом на фоне гор и заката"
+            loading="lazy"
+          />
+          <span class="card__label">&lt;lifes-style: none;&gt;</span>
+        </div>
+        <div class="card__body">
+          <p>
+            Переходы и keyframes сначала пугали. Потом я понял: анимация — это
+            просто время, функция и повторение.
+          </p>
+          <p>Помогает сделать паузу и вернуться к одной конкретной ошибке.</p>
+          <div class="card__actions">
+            <button
+              type="button"
+              class="card__icon-button"
+              aria-label="Нравится"
+              aria-pressed="false"
+            >
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path
+                    class="contour"
+                    d="M6 6h9v3h3v3h3V9h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"
+                  />
+                  <path
+                    class="main-body"
+                    d="M6 9h9v3h3v3h3v-3h3V9h9v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z"
+                  />
+                  <path
+                    class="core"
+                    d="M12 15h15v3h-3v3h-3v3h-3v-3h-3v-3h-3z"
+                  />
+                </g>
+                <path
+                  class="sparks"
+                  d="M0 3h3v3H0zm18-3h3v3h-3zm18 3h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3zM9 33h3v3H9zm18 0h3v3h-3z"
+                />
+              </svg>
+            </button>
+            <button
+              type="button"
+              class="card__like-button command-button"
+              aria-pressed="false"
+            >
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">«Сейчас я здесь»</h2>
+        <div class="card__media">
+          <img
+            class="card__image filter-7"
+            width="768"
+            height="768"
+            src="./images/journey.png"
+            alt="Пиксельный автодом на фоне гор и заката"
+            loading="lazy"
+          />
+          <span class="card__label">&lt;experience&gt;</span>
+        </div>
+        <div class="card__body">
+          <p>
+            Сначала казалось, что проекты не по силам. Но один шаг за другим — и
+            вот уже готовый сайт, который открывается в браузере.
+          </p>
+          <p>Впереди ещё много кода. Эту остановку хочется запомнить.</p>
+          <div class="card__actions">
+            <button
+              type="button"
+              class="card__icon-button"
+              aria-label="Нравится"
+              aria-pressed="false"
+            >
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path
+                    class="contour"
+                    d="M6 6h9v3h3v3h3V9h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z"
+                  />
+                  <path
+                    class="main-body"
+                    d="M6 9h9v3h3v3h3v-3h3V9h9v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z"
+                  />
+                  <path
+                    class="core"
+                    d="M12 15h15v3h-3v3h-3v3h-3v-3h-3v-3h-3z"
+                  />
+                </g>
+                <path
+                  class="sparks"
+                  d="M0 3h3v3H0zm18-3h3v3h-3zm18 3h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3zM9 33h3v3H9zm18 0h3v3h-3z"
+                />
+              </svg>
+            </button>
+            <button
+              type="button"
+              class="card__like-button command-button"
+              aria-pressed="false"
+            >
+              <span class="button__text">Like</span>
             </button>
           </div>
         </div>
       </article>
     </main>
-
-    <footer class="footer block">
-      <p class="footer__text">
-        Курс вёрстки — это путь от первого тега до закрывающего.
-      </p>
-      <button class="command-button" type="button" id="save-button">
-        <span class="button__text">Сохранить на память</span>
+    <footer class="footer">
+      <button type="button" class="command-button save" id="save-button">
+        <svg class="disk" aria-hidden="true" viewBox="0 0 24 24">
+          <use href="#disk" /></svg
+        ><span class="button__text">Сохранить на память</span>
       </button>
     </footer>
-
+    <dialog aria-labelledby="message" id="memory">
+      <div class="message">
+        <svg class="disk" aria-hidden="true" viewBox="0 0 24 24">
+          <use href="#disk" />
+        </svg>
+        <p id="message">Вставьте дискету, чтобы продолжить</p>
+      </div>
+      <form method="dialog">
+        <button class="command-button">
+          <span class="button__text">ОК</span>
+        </button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/memory.js"></script>
   </body>
 </html>
